@@ -1,0 +1,60 @@
+GITHUB / ZENODO DELTA-ONLY UPDATE PACKAGE (v2.2.0 - BIOSYS-D-26-01844 Major Revision)
+======================================================================================
+Only updated and newly added files are included below.
+Unchanged repository files EXCLUDED from upload: Figure1.png, Figure1.pdf, Figure 1.png,
+Figure1_Conceptual_Framework.py, LICENSE, requirements.txt, environment.yml.
+
+Status         Bytes  SHA-256                                                           Path
+-------------------------------------------------------------------------------------------------------------------
+UPDATED       48,903  2250d06c76e10585a540b8a4a38e61ac3a4a87b4325f502bccbe6d91e673cf34  simulation_core.py
+NEW           21,962  e190857fdb4928183d9d3c010169756cf6166573815cc7a983fef488dbcabecc  omml_equations.py
+UPDATED       55,417  ec650e368463ce8998e7691952d4cfe45ec117bfa55384187b6cf07b8346205c  Figure2_Kuramoto_MainDynamics.py
+UPDATED       69,980  b28253d83c8269d4588dc03dcf93c6d24337b7f4928c2885132106b250239545  Figure2_Kuramoto_MainDynamics.ipynb
+UPDATED       28,716  18cafb8dcbacc41042aa072558cb3ba42395f2717cb1c25faccbff1336cbad41  Figure3_Attractor_Landscape.py
+UPDATED       37,512  e67e78d30440e0d6cac17db2069d23180f41ce91e57d704beb8a9071383fa09c  Figure3_Attractor_Landscape.ipynb
+UPDATED        3,758  8b5fd2275d29eed572aae42deb7438cf0ae34eeee2aba70395e5ee52bbd93ec8  aggregate_metrics.py
+UPDATED        3,569  3412cefea2f4065528a3c52937a4ea9bbca0928c5fc416ece9e427cde6c1b5bd  make_notebooks.py
+UPDATED       22,562  61ae1e6967fbb31ee99652c0f59eac006de17ac00ce043eae3b2897fe16da15e  build_manuscript_docx.py
+UPDATED    1,803,015  d4bbcc45afa8d8901e37ff6637b8d299423c5c09123ccedc7b1a802591ee3776  Figure2.png
+UPDATED       74,219  626ef156364713cf75fcf1fca8749f159fc4350e24cf89d439800c5fc2a33fe9  Figure2.pdf
+UPDATED    1,803,015  d4bbcc45afa8d8901e37ff6637b8d299423c5c09123ccedc7b1a802591ee3776  Figure 2.png
+UPDATED      694,754  67acd1f3c710ab2b3ba9dd4a4777791db2c7f1dffff8a50932f7f09dc70044f5  Figure3.png
+UPDATED       56,044  fcd0d2d9097c4f66337ce759087d457bb8cf68958d90c185f5d61beac0ecd641  Figure3.pdf
+UPDATED      694,754  67acd1f3c710ab2b3ba9dd4a4777791db2c7f1dffff8a50932f7f09dc70044f5  Figure 3.png
+UPDATED      544,192  90f1af2a12cb94722159003d06de157b87faae5f59915356c2a27774eb3f8e4f  FigureS1.png
+UPDATED       45,690  8fa832410e8fd4d6fbada9ac45da99ca3293ac50d85f43e93d432acae2255344  FigureS1.pdf
+UPDATED      544,192  90f1af2a12cb94722159003d06de157b87faae5f59915356c2a27774eb3f8e4f  Figure S1.png
+UPDATED      792,969  d7e892c72b11bdf6a52e7ac85fd4a6f64bfa0f6d7dfb17f7c8f51fc0e36b823b  FigureS2.png
+UPDATED       71,580  3a280590c5556368afcfce8ca44d195468f17ae902a218e9b3665f69c0ac84ea  FigureS2.pdf
+UPDATED      792,969  d7e892c72b11bdf6a52e7ac85fd4a6f64bfa0f6d7dfb17f7c8f51fc0e36b823b  Figure S2.png
+NEW          716,020  f50eea3fc42007641b7699b714a576ec2d7d45b705833b8215eb96039287b366  FigureS3.png
+NEW           45,512  ffd638572673362d68c578c697a901c6652b69f52e49e2693be14e6e6d858a00  FigureS3.pdf
+NEW          716,020  f50eea3fc42007641b7699b714a576ec2d7d45b705833b8215eb96039287b366  Figure S3.png
+NEW          779,815  df974265208f8c45fd1561ca7a7da3c6bb45c368d228495789f1d2dd7680e095  FigureS4.png
+NEW           46,322  2214d9f20ea07add9988c4aa5794e008fde61f326a8a3b975b1d55bfbba7803e  FigureS4.pdf
+NEW          779,815  df974265208f8c45fd1561ca7a7da3c6bb45c368d228495789f1d2dd7680e095  Figure S4.png
+UPDATED       98,375  191599d46f53526a3b5b01425ca90e26083fd6dfc1067332ccd50d634d8be038  Manuscript.md
+UPDATED    3,396,682  e337ee8b73c9579a3df670415b65c5472a50ac074e017d18c890c0b2c43ea78b  Manuscript.docx
+UPDATED    3,396,682  e337ee8b73c9579a3df670415b65c5472a50ac074e017d18c890c0b2c43ea78b  Manuscript_Complete_with_Figures.docx
+UPDATED       32,857  575514b55a7477b25d96a6bb9f760a70402b3245d4b80de32d1ab6c7b1fc1804  Supplementary_Material.md
+UPDATED    2,430,953  82de0283f96d08d072167bea49711429490cf9791037aac0ff29e41bf3307601  Supplementary_Material.docx
+UPDATED    2,430,953  82de0283f96d08d072167bea49711429490cf9791037aac0ff29e41bf3307601  Supplementary Material.docx
+UPDATED       33,196  09c25e450c854e65fef928afbf667d72f2dff41f8459096c487d171b2ce94f44  Response_to_Reviewers.md
+UPDATED       56,371  8df2bd27503c62fc29206c8d02d8db695d8ac3eeab5a83134539cb066c048dbd  Response_to_Reviewers.docx
+UPDATED        6,506  0bff9aa0569d3a414c5eaade7879e2712d9a1501a4e1c810a0ba73afacd9a204  README.md
+UPDATED        6,666  1d77c2dd908c0b28b0405a99315c5e2d64a7afdc42c762baf1b4105eee99aeb7  CHANGELOG.md
+UPDATED        3,420  acc95a247a1477c9aa7d05f19d06efcd54cdee7037dae166bd4b60973e03c8db  .zenodo.json
+UPDATED        1,679  188adb400479e4ab6aa946dcd684621c5db10dc8e6112df9b178fac5a61fb068  CITATION.cff
+NEW              481  1ecdd9f4fdafe4e4c156d59015d4cb75cff92ecc9e4f555e8d62baf99040d38f  results/developmental_escape_rmst.csv
+UPDATED       10,200  290412dd33be5988c84c1d91149b4ed7d5e47f8011a3c23efc10b7a21c4403fc  results/developmental_pruning_trajectory.csv
+UPDATED        1,119  33b54ba9971ae5a48bb7be6721b5936f7d7ecc323821a630393b279d50f80a7c  results/kramers_scaling_analysis.csv
+NEW              477  68570f710bbd01ce29be32cb84d74b135fba6871b9caf3a00efb31ffd3256454  results/multi_population_scaling.csv
+NEW            3,072  5eab8980c6a6a0d787b12ae5d7bdf7522256536619c5dcdfb5e54b0441703854  results/multigradient_readout_assay.csv
+NEW            6,997  5d63605996467504f16ebdc662c739884f367012f3288b1a4562548572235c5c  results/multipop_controlled_scaling.csv
+UPDATED        2,922  9d87887bdb5a5ec260c82ca257a594a35578ea5df41ea7d0b85d84b404bc55c1  results/noise_stability_ite.csv
+NEW              331  8bc6fadbb958837d6fe9cadeb9f913cb7808a59148200d95357dbd3f465776bf  results/prcc_global_sensitivity.csv
+NEW            2,121  2252f8c6caef6610dde0c4f1f9e3a29c4aa3f9ee9071c9de58afc1b3f23e6912  results/pruning_ablation_and_constructions.csv
+UPDATED       23,312  68ac584d07e23be1e1d8b01623d0eba39867f44d186a9d199c6f3905b21cccbb  results/summary_metrics.json
+NEW           16,511  6c9b2ff6d74ddd07b4ccfd567abac3f6080d04adef49bdae63b6e2be68015dbc  results/summary_metrics_figure2.json
+NEW            3,540  5bf3389f8ff76f28c9f059349d77065b11a9ce9a007e6b2ec3a42a12b8611e4d  results/summary_metrics_figure3.json
+UPDATED          664  4f42584aa5b0361b78bff5f0261b0940d7946b627312db3e9441c5e5b7d07817  results/two_by_two_factorial_escape.csv
